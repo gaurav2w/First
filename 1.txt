@@ -1,3 +1,4 @@
 This is my first day i guess. its actually december smth of 2026, since 2027 is about to start i want to take 2027 whole year to learn everything and get a good job at the end of 2027 :)
 i hope I'm able to acehieve my dream.
 so anything i do here gets automatically saved in github huh.
+no it doesnt i have to commit it from the github desktop app i havent figured it out how to do it from the git command line or is there any oother easier way to do it.
